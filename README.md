@@ -14,13 +14,13 @@ x install llamafile
 
 ## Code insight
 
-Total: **337,746** lines of code across **430** files in the top 5 languages.
+Total: **338,047** lines of code across **431** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 267,707 | 95,404 | 23,085 | 117 |
-| CHeader | 30,318 | 24,680 | 5,241 | 151 |
-| Cpp | 24,905 | 4,525 | 2,670 | 137 |
+| CHeader | 30,320 | 24,690 | 5,243 | 151 |
+| Cpp | 25,190 | 4,620 | 2,710 | 138 |
 | Python | 4,101 | 219 | 809 | 21 |
 | Bitbake | 3,580 | 450 | 578 | 4 |
 
@@ -33,27 +33,27 @@ Total: **337,746** lines of code across **430** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.10.6` (2026-09-15)
-- **Last commit**: 2026-11-05
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 26,753 · **Forks**: 1,680 · **Open issues**: 612 · **Contributors**: 88
+- **Stars**: 26,756 · **Forks**: 1,682 · **Open issues**: 612 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 217 · **Open PRs**: 18 · **Closed issues**: 422 · **Open issues**: 190 · **Commits**: 880
+- **Releases**: 43 · **Merged PRs**: 218 · **Open PRs**: 21 · **Closed issues**: 422 · **Open issues**: 190 · **Commits**: 881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for llamafile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:58:37Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:43:21Z._
