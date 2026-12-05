@@ -32,40 +32,41 @@ Total: **338,047** lines of code across **431** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.10.6` (2026-09-15)
+- **Latest**: `0.10.7` (2026-12-04)
 - **Last commit**: 2026-12-01
-- **Assets in release**: 7
+- **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 26,772 · **Forks**: 1,685 · **Open issues**: 612 · **Contributors**: 88
+- **Stars**: 26,778 · **Forks**: 1,685 · **Open issues**: 612 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 218 · **Open PRs**: 21 · **Closed issues**: 422 · **Open issues**: 190 · **Commits**: 881
+- **Releases**: 44 · **Merged PRs**: 218 · **Open PRs**: 19 · **Closed issues**: 422 · **Open issues**: 190 · **Commits**: 881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [diffusionfile-0.10.6](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/diffusionfile-0.10.6) | 70.5 MiB | `other` |
-| [llamafile-0.10.6](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/llamafile-0.10.6) | 351.0 MiB | `other` |
-| [llamafile-0.10.6-thin](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/llamafile-0.10.6-thin) | 41.8 MiB | `other` |
-| [llamafile-0.10.6.zip](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/llamafile-0.10.6.zip) | 261.0 MiB | `other` |
-| [transcribefile-0.10.6](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/transcribefile-0.10.6) | 7.3 MiB | `other` |
-| [whisperfile-0.10.6](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/whisperfile-0.10.6) | 5.2 MiB | `other` |
-| [zipalign-0.10.6](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.6/zipalign-0.10.6) | 831.6 KiB | `other` |
+| [agentfile-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/agentfile-0.10.7) | 21.0 MiB | `other` |
+| [diffusionfile-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/diffusionfile-0.10.7) | 70.5 MiB | `other` |
+| [llamafile-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/llamafile-0.10.7) | 350.1 MiB | `other` |
+| [llamafile-0.10.7-thin](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/llamafile-0.10.7-thin) | 44.9 MiB | `other` |
+| [llamafile-0.10.7.zip](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip) | 280.8 MiB | `other` |
+| [transcribefile-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/transcribefile-0.10.7) | 8.3 MiB | `other` |
+| [whisperfile-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/whisperfile-0.10.7) | 5.2 MiB | `other` |
+| [zipalign-0.10.7](https://github.com/Mozilla-Ocho/llamafile/releases/download/0.10.7/zipalign-0.10.7) | 831.6 KiB | `other` |
 
 ## Improve this data
 
@@ -76,4 +77,4 @@ Install metadata for llamafile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:42:06Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:47:33Z._
