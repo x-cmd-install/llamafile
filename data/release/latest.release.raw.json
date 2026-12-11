@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 22047322,
       "digest": "sha256:644f1417fbefacf13d3ab4181b325c27a172b6bd6b90d9ec296c29626066578d",
-      "download_count": 581,
+      "download_count": 671,
       "created_at": "2026-12-04T21:12:47Z",
       "updated_at": "2026-12-04T21:12:49Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/agentfile-0.10.7"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 73956498,
       "digest": "sha256:02094a16efd211d3122d0ebc30923b69ad51b716988505ab59a92b04be1b10a4",
-      "download_count": 202,
+      "download_count": 244,
       "created_at": "2026-12-04T21:12:49Z",
       "updated_at": "2026-12-04T21:12:52Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/diffusionfile-0.10.7"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 367091253,
       "digest": "sha256:fc6c53ebb362257d3a87df0c20e424381b16bf0d790e4e25aa64e32adfe3e9a5",
-      "download_count": 3150,
+      "download_count": 3643,
       "created_at": "2026-12-04T21:12:52Z",
       "updated_at": "2026-12-04T21:13:06Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 47128540,
       "digest": "sha256:ee84f603ad131458cb4c9be6c272286660ddff0b5dde09b19c132cd0f95a1e47",
-      "download_count": 528,
+      "download_count": 620,
       "created_at": "2026-12-04T21:13:06Z",
       "updated_at": "2026-12-04T21:13:08Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7-thin"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 294400229,
       "digest": "sha256:72fee218c3d3a439b255fb9d1cf0ae9eed2326798699fcfe73f274ff8f1e1d4d",
-      "download_count": 626,
+      "download_count": 739,
       "created_at": "2026-12-04T21:13:08Z",
       "updated_at": "2026-12-04T21:13:19Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8748632,
       "digest": "sha256:02fc851102f0b63751808c2570f95724a31a407dc5583290ab59597ddb9a5892",
-      "download_count": 103,
+      "download_count": 127,
       "created_at": "2026-12-04T21:13:19Z",
       "updated_at": "2026-12-04T21:13:20Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/transcribefile-0.10.7"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5469527,
       "digest": "sha256:5a1ecbe56b4aa32e5832794c7f9e02b314be50dec57a8b555dddd4f72413ff4b",
-      "download_count": 178,
+      "download_count": 211,
       "created_at": "2026-12-04T21:13:20Z",
       "updated_at": "2026-12-04T21:13:21Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/whisperfile-0.10.7"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 851513,
       "digest": "sha256:7eac59c658226027b365d92131babf06341f746fb20c0db33115bbdf5c5c6c4b",
-      "download_count": 141,
+      "download_count": 178,
       "created_at": "2026-12-04T21:13:21Z",
       "updated_at": "2026-12-04T21:13:21Z",
       "browser_download_url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/zipalign-0.10.7"
