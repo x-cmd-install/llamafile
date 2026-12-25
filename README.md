@@ -38,22 +38,22 @@ Total: **340,966** lines of code across **438** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 26,972 · **Forks**: 1,683 · **Open issues**: 611 · **Contributors**: 88
+- **Stars**: 26,976 · **Forks**: 1,685 · **Open issues**: 611 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 233 · **Open PRs**: 24 · **Closed issues**: 422 · **Open issues**: 189 · **Commits**: 897
+- **Releases**: 44 · **Merged PRs**: 233 · **Open PRs**: 25 · **Closed issues**: 422 · **Open issues**: 189 · **Commits**: 897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for llamafile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:13:06Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:00:26Z._
