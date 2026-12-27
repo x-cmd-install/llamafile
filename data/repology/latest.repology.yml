@@ -56,12 +56,39 @@
     - APL
   categories:
     - extra/development
-- repo: wikidata
-  srcname: Q127426082
+- repo: vaur
+  srcname: llamafile
+  binname: llamafile
   visiblename: llamafile
   version: 0.10.7
-  origversion: null
+  origversion: 0.10.7-1
   status: newest
-  summary: software that simplifies distributing and using large language models on consumer-grade hardware and on multiple operating systems
+  summary: Distribute and run LLMs with a single file
+  maintainers:
+    - maintuner@aur
   licenses:
-    - Apache License 2.0
+    - Apache-2.0
+- repo: vaur
+  srcname: llamafile-bin
+  binname: llamafile-bin
+  visiblename: llamafile-bin
+  version: 0.10.7
+  origversion: 0.10.7-1
+  status: newest
+  summary: Distribute and run LLMs with a single file
+  maintainers:
+    - maintuner@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: llamafile-git
+  binname: llamafile-git
+  visiblename: llamafile-git
+  version: 0.10.7.r891.389ca81
+  origversion: 0.10.7.r891.389ca81-1
+  status: rolling
+  summary: Distribute and run LLMs with a single file.
+  maintainers:
+    - maintuner@aur
+  licenses:
+    - Apache-2.0
